@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm João 👋
 
-<!--
-**joao1151/joao1151** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Engineer from Salvador, Brazil (UTC-3) building web apps, SaaS products and data-heavy interfaces with **Vue 3, React and TypeScript**, and now bringing **Generative AI** into real products.
 
-Here are some ideas to get you started:
+- 🏥 Building public health systems for the Bahia State Health Department
+- 🚀 Co-founder & Frontend Lead at **PandyPost**, a social media automation SaaS
+- 🎓 Postgraduate in Applied Generative AI & Intelligent Architectures (UNIFACS) + Itaú Java with AI Bootcamp
+- 🌎 Open to remote roles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+**Frontend:** TypeScript · Vue 3 · React · Tailwind CSS · Vuetify · PrimeVue  
+**Quality:** Vitest · Cypress · VitePress  
+**Other:** Docker · Python · Java/Spring Boot · LLMs & AI agents
+
+### Find me
+[LinkedIn](https://www.linkedin.com/in/joaomagalhaes-dev/) · etcjoao@gmail.com
